@@ -1,4 +1,26 @@
--- Slapple AutoFarm GUI Tolik_scripter1
+--[[
+                                                                                                                                                                    
+                                                                                                                                                                    
+                                  TTTTTTTTTTTTTTTTTTTTTTT     OOOOOOOOO     LLLLLLLLLLL             IIIIIIIIIIKKKKKKKKK    KKKKKKK                                  
+                                  T:::::::::::::::::::::T   OO:::::::::OO   L:::::::::L             I::::::::IK:::::::K    K:::::K                                  
+                                  T:::::::::::::::::::::T OO:::::::::::::OO L:::::::::L             I::::::::IK:::::::K    K:::::K                                  
+                                  T:::::TT:::::::TT:::::TO:::::::OOO:::::::OLL:::::::LL             II::::::IIK:::::::K   K::::::K                                  
+                                  TTTTTT  T:::::T  TTTTTTO::::::O   O::::::O  L:::::L                 I::::I  KK::::::K  K:::::KKK                                  
+                                          T:::::T        O:::::O     O:::::O  L:::::L                 I::::I    K:::::K K:::::K                                     
+                                          T:::::T        O:::::O     O:::::O  L:::::L                 I::::I    K::::::K:::::K                                      
+ ---------------  ---------------         T:::::T        O:::::O     O:::::O  L:::::L                 I::::I    K:::::::::::K      ---------------  --------------- 
+ -:::::::::::::-  -:::::::::::::-         T:::::T        O:::::O     O:::::O  L:::::L                 I::::I    K:::::::::::K      -:::::::::::::-  -:::::::::::::- 
+ ---------------  ---------------         T:::::T        O:::::O     O:::::O  L:::::L                 I::::I    K::::::K:::::K     ---------------  --------------- 
+                                          T:::::T        O:::::O     O:::::O  L:::::L                 I::::I    K:::::K K:::::K                                     
+                                          T:::::T        O::::::O   O::::::O  L:::::L         LLLLLL  I::::I  KK::::::K  K:::::KKK                                  
+                                        TT:::::::TT      O:::::::OOO:::::::OLL:::::::LLLLLLLLL:::::LII::::::IIK:::::::K   K::::::K                                  
+                                        T:::::::::T       OO:::::::::::::OO L::::::::::::::::::::::LI::::::::IK:::::::K    K:::::K                                  
+                                        T:::::::::T         OO:::::::::OO   L::::::::::::::::::::::LI::::::::IK:::::::K    K:::::K                                  
+                                        TTTTTTTTTTT           OOOOOOOOO     LLLLLLLLLLLLLLLLLLLLLLLLIIIIIIIIIIKKKKKKKKK    KKKKKKK                                  
+                                                                                                                                                                    
+                                                                                                                                                                    
+                                                                                                                                                                                                                                                                                               
+]]
 local Players = game:GetService("Players")
 local workspace = game:GetService("Workspace")
 local coreGui = game:GetService("CoreGui")
